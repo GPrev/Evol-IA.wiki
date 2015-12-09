@@ -6,3 +6,4 @@
 # Le code
 - [Structure du projet](https://github.com/GPrev/Evol-IA/wiki/Structure-du-projet)
 - [PokeMath](https://github.com/GPrev/Evol-IA/wiki/PokeMath)
+- [PokeBattle](https://github.com/GPrev/Evol-IA/wiki/PokeBattle)
