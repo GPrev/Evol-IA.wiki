@@ -1,6 +1,6 @@
 # PokeBattle
 
-Cette bibliothèque contient la gestion des dresseurs et des combats.
+Cette librairie C# contient la gestion des dresseurs et des combats.
 
 ## Dépendances
 
