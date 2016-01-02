@@ -21,7 +21,7 @@ Ses fonctions principales sont :
 - *GetNextActions(id)* : Permet de récupérer la liste des actions possibles pour un joueur donné.
 - *CanMakeActions(list)* : Permet de savoir si la liste des actions donnée (une action par joueur) est valide.
 - *MakeActions(list)* : Permet d'appliquer les actions données.
-- *Clone()* : Permet de cloner l'état. Clone également tous les objets (Pokemon, dresseurs...) référencés.
+- *Clone()* : Permet de cloner l'état. Clone également tous les objets (Pokemon, dresseurs...) référencés. Le type de retour étant *object*, il faudra le caster comme suit : `BattleState newState = myState.Clone() as BattleState`
 
 
 ### BattleAction
