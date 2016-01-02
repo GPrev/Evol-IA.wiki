@@ -8,3 +8,4 @@
 # Les projets
 - [PokeRules](https://github.com/GPrev/Evol-IA/wiki/PokeRules)
 - [Evol'IA](https://github.com/GPrev/Evol-IA/wiki/Evol'IA)
+- [Evol'UI](https://github.com/GPrev/Evol-IA/wiki/Evol'UI)
