@@ -15,3 +15,7 @@ Dans un premier temps on utilisera des règles sans aléatoire. L'ajouter provoq
 
 Lors de la décision du coup, l'IA choisit en même temps que son adversaire. Pour deviner le choix de ce dernier, elle peut supposer qu'il joue aléatoirement, qu'il suppose que l'IA joue de manière optimale ou qu'il devine ses mouvements.
 Ces 3 approches peuvent voter avec des coefficients qui seront fixés suite à une approche par génétique.
+
+## Algorithmie adaptative
+
+Une autre idée serait de regrouper plusieurs IA et de les faire voter. Leur poids de vote serait adapté à chaque tour en fonction de leur aptitude à prédire les choix de l'adversaire.
