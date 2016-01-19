@@ -19,3 +19,8 @@ Ces 3 approches peuvent voter avec des coefficients qui seront fixés suite à u
 ## Algorithmie adaptative
 
 Une autre idée serait de regrouper plusieurs IA et de les faire voter. Leur poids de vote serait adapté à chaque tour en fonction de leur aptitude à prédire les choix de l'adversaire.
+
+## Visualisation des arbres de recherche
+
+La visualisation peut se faire avec graphviz.
+http://www.webgraphviz.com/
